@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these tables, please name them as below."
+type: dataset
+title: "Posso open tables: paydays 2027, British rates from April 2027 and British public pay after tax"
+version: 1.0.0
+date-released: 2026-12-28
+authors:
+  - name: Posso
+    website: "https://getposso.com/"
+url: "https://getposso.com/open/"
+license: CC-BY-4.0
+abstract: "Paydays and benefit days of 2027 in seven countries with the reason for every move, 281 British benefit, pension, wage and tax rates before and after April 2027, and 730 British public pay points after pension, Income Tax and National Insurance. Every row names its official source."
+keywords:
+  - payday
+  - public holidays
+  - benefits
+  - state pension
+  - minimum wage
+  - public sector pay
+  - United Kingdom

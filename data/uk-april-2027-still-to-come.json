@@ -1,0 +1,13 @@
+{
+ "title": "April 2027: not announced yet",
+ "version": "1.0.0",
+ "licence": "CC BY 4.0",
+ "sources": "SOURCES.md",
+ "rows": [
+  {"item": "TV licence, colour", "until_march_2027": "180.00", "per": "year", "known_so_far": null, "expected": "last year: 6 February", "who": "Department for Culture, Media and Sport", "applies_in": "United Kingdom", "source": "https://www.gov.uk/government/news/cost-of-tv-licence-fee-set-for-202627", "checked": "2026-12-28"},
+  {"item": "Energy price cap", "until_march_2027": null, "per": null, "known_so_far": "the cap from 1 January to 31 March 2027 is 26 % above the one before", "expected": "by 23 February 2027", "who": "Ofgem", "applies_in": "England, Scotland, Wales", "source": "https://www.ofgem.gov.uk/energy-regulation/domestic-and-non-domestic/energy-pricing-rules/energy-price-cap", "checked": "2026-12-28"},
+  {"item": "Council Tax, average Band D", "until_march_2027": "2392.00", "per": "year", "known_so_far": "draft limit without a local vote for most large councils: under 5 %", "expected": "last year: 25 March (all councils in one table)", "who": "Ministry of Housing, Communities and Local Government", "applies_in": "England", "source": "https://www.gov.uk/government/publications/referendums-relating-to-council-tax-increases-principles-england-report-2027-to-2028-draft", "checked": "2026-12-28"},
+  {"item": "Student loan repayment threshold, Plan 1", "until_march_2027": "26900.00", "per": "year", "known_so_far": "not in the announcement of 12 November 2026", "expected": null, "who": "Department for Education", "applies_in": "United Kingdom", "source": "https://www.gov.uk/repaying-your-student-loan", "checked": "2026-12-28"},
+  {"item": "Student loan repayment threshold, Plan 4", "until_march_2027": "33795.00", "per": "year", "known_so_far": "not in the announcement of 12 November 2026", "expected": null, "who": "Scottish Government", "applies_in": "Scotland", "source": "https://www.gov.uk/repaying-your-student-loan", "checked": "2026-12-28"}
+ ]
+}
